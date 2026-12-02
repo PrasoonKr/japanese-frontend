@@ -100,7 +100,7 @@ function ApplyJobPage() {
             <Group justify="space-between">
               <Stack gap={2}>
                 <Text size="xs" fw={700} c="japaneseRed.7" style={{ textTransform: 'uppercase' }}>
-                  Applying For
+                  Sample role
                 </Text>
                 <Title order={3} c="deepNavy.8">
                   {job.title}
@@ -133,15 +133,15 @@ function ApplyJobPage() {
             </Box>
 
             <Title order={2} c="deepNavy.8" mb="xs">
-              Application Submitted Successfully
+              Sample Application Complete
             </Title>
             <Text c="dimmed" size="sm" mb="md">
-              Reference Tracking ID:{' '}
+              Demo reference:{' '}
               <strong style={{ color: '#B74736' }}>{submittedResponse.applicationId}</strong>
             </Text>
 
             <Text c="gray.7" maw={520} mx="auto" size="md" mb="xl">
-              {submittedResponse.message}
+              You have completed the example application.
             </Text>
 
             <Group justify="center" gap="md">
@@ -162,10 +162,10 @@ function ApplyJobPage() {
           <Card withBorder padding="xl" radius="md" style={{ borderColor: '#E8E2D9' }}>
             <Stack gap="xs" mb="lg">
               <Title order={2} c="deepNavy.8">
-                Submit Candidate Profile
+                Sample Application
               </Title>
               <Text size="sm" c="dimmed">
-                Please complete the details below. Our bilingual talent specialists will review your application.
+                Use fictional details to preview the application process for this sample role.
               </Text>
             </Stack>
 
@@ -344,7 +344,7 @@ function ApplyJobPage() {
                   mt="md"
                   loading={applyMutation.isPending}
                 >
-                  Submit Application
+                  Submit Sample Application
                 </Button>
               </Stack>
             </form>

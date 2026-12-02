@@ -77,7 +77,7 @@ const COURSES_DATA: CourseItem[] = [
       'Basic grammar particles, tenses, and polite forms (Desu/Masu)',
       'Everyday conversation drills, listening exercises & JLPT N5 mock tests'
     ],
-    careerScope: 'Eligible for student visa to Japan language schools & entry-level administrative bilingual roles.'
+    careerScope: 'Build a foundation for introducing yourself and understanding everyday Japanese.'
   },
   {
     id: 'n4',
@@ -97,7 +97,7 @@ const COURSES_DATA: CourseItem[] = [
       'Workplace and conversational listening audio drills',
       'Comprehensive JLPT N4 exam preparation with previous years papers'
     ],
-    careerScope: 'Meets the mandatory language threshold for TITP / SSW worker visas in Japan and associate coordinator jobs.'
+    careerScope: 'Read short messages and follow simple instructions in familiar situations.'
   },
   {
     id: 'n3',
@@ -177,7 +177,7 @@ const COURSES_DATA: CourseItem[] = [
       'Mock interview simulations with native/experienced Japanese evaluators',
       'Hou-Ren-So (Reporting, Communicating, Consulting) workplace practice'
     ],
-    careerScope: 'Drastically improves interview clearance rates for Japanese MNCs and Tokyo visa sponsors.'
+    careerScope: 'Practice presenting your experience and discussing technical work in Japanese interviews.'
   }
 ];
 
@@ -320,7 +320,7 @@ function CoursesPage() {
 
                 <Box p="xs" style={{ backgroundColor: '#F8F2EB', borderRadius: 6 }} mt="sm">
                   <Text size="xs" fw={700} c="deepNavy.8">
-                    Career & Visa Scope:
+                    Workplace skills
                   </Text>
                   <Text size="xs" c="gray.7">
                     {course.careerScope}
@@ -392,10 +392,10 @@ function CoursesPage() {
                 <IconBuilding size={26} />
               </ThemeIcon>
               <Text fw={700} size="sm" c="#FFF">
-                100% Placement Support
+                Placement Support
               </Text>
               <Text size="xs" c="gray.4" mt={4}>
-                Direct hiring connections with Japanese MNCs in India and language schools in Tokyo.
+                Get help preparing for interviews and finding roles that use your Japanese language skills.
               </Text>
             </Box>
           </SimpleGrid>

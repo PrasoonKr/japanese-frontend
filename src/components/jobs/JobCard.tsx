@@ -129,7 +129,7 @@ export const JobCard: React.FC<JobCardProps> = ({ job }) => {
             size="xs"
             rightSection={<IconArrowRight size={14} />}
           >
-            Apply Now
+            Sample Application
           </Button>
         </Link>
       </Group>

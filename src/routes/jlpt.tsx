@@ -57,7 +57,7 @@ function JlptPage() {
                 What is the JLPT?
               </Title>
               <Text size="sm" c="gray.7" style={{ lineHeight: 1.7 }}>
-                Administered globally by the <strong>Japan Foundation</strong> and <strong>Japan Educational Exchanges and Services (JEES)</strong>, the JLPT certification is mandatory for admission to Japanese universities, government scholarship evaluations, technical visa approvals, and corporate job appointments at Japanese multinational firms worldwide.
+                The JLPT assesses Japanese language knowledge, reading, and listening across five levels. Employers may use a JLPT result alongside interviews and job-specific assessments.
               </Text>
               <Group gap="lg" mt="xs">
                 <Group gap={6}>
@@ -100,7 +100,7 @@ function JlptPage() {
                   <Table.Th style={{ color: '#FFF' }}>Kanji & Vocabulary</Table.Th>
                   <Table.Th style={{ color: '#FFF' }}>Test Sections & Time</Table.Th>
                   <Table.Th style={{ color: '#FFF' }}>Total Points / Pass Mark</Table.Th>
-                  <Table.Th style={{ color: '#FFF' }}>Career & Visa Recognition</Table.Th>
+                  <Table.Th style={{ color: '#FFF' }}>Practical language skills</Table.Th>
                 </Table.Tr>
               </Table.Thead>
               <Table.Tbody>
@@ -118,7 +118,7 @@ function JlptPage() {
                     100 / 180 Marks<br />(Section min: 19/60)
                   </Table.Td>
                   <Table.Td>
-                    Near-native mastery. Conference interpretation, VP / Country Head, 15 points on Japan Highly Skilled Visa.
+                    Follow complex discussions and interpret nuanced written material.
                   </Table.Td>
                 </Table.Tr>
 
@@ -136,7 +136,7 @@ function JlptPage() {
                     90 / 180 Marks<br />(Section min: 19/60)
                   </Table.Td>
                   <Table.Td>
-                    Business standard for MNCs. IT engineers, translators, project leads. 10 points for Japan Skilled Visa.
+                    Understand detailed reports and follow discussions on familiar professional topics.
                   </Table.Td>
                 </Table.Tr>
 
@@ -154,7 +154,7 @@ function JlptPage() {
                     95 / 180 Marks<br />(Section min: 19/60)
                   </Table.Td>
                   <Table.Td>
-                    Workplace conversational threshold. Software engineers, technical support, operations coordinators.
+                    Understand the main points of everyday conversations and written updates.
                   </Table.Td>
                 </Table.Tr>
 
@@ -172,7 +172,7 @@ function JlptPage() {
                     90 / 180 Marks<br />(Section min: 38/120 & 19/60)
                   </Table.Td>
                   <Table.Td>
-                    Mandatory minimum requirement for Specified Skilled Worker (SSW) and Technical Intern Training in Japan.
+                    Read short messages and follow everyday conversations spoken slowly.
                   </Table.Td>
                 </Table.Tr>
 
@@ -190,7 +190,7 @@ function JlptPage() {
                     80 / 180 Marks<br />(Section min: 38/120 & 19/60)
                   </Table.Td>
                   <Table.Td>
-                    Foundation level. Mandatory requirement for Student Visa application to Japanese language schools.
+                    Recognize common expressions and understand simple introductions.
                   </Table.Td>
                 </Table.Tr>
               </Table.Tbody>

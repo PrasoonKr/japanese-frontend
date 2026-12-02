@@ -24,7 +24,7 @@ export const Route = createFileRoute('/gallery')({
 interface GalleryItem {
   id: string;
   title: string;
-  category: 'classroom' | 'cultural' | 'placements' | 'japan';
+  category: 'classroom' | 'cultural' | 'placements';
   tag: string;
   description: string;
   imgUrl: string;
@@ -72,14 +72,6 @@ const GALLERY_DATA: GalleryItem[] = [
     imgUrl: 'https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=80',
   },
   {
-    id: 'g6',
-    title: 'Send-off Ceremony for Students Departing to Tokyo',
-    category: 'japan',
-    tag: 'Study in Japan',
-    description: 'Warm farewell to our student batch flying to Tokyo language schools on student visas.',
-    imgUrl: 'https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80',
-  },
-  {
     id: 'g7',
     title: 'JLPT N3 Examination Mock Test Day',
     category: 'classroom',
@@ -94,14 +86,6 @@ const GALLERY_DATA: GalleryItem[] = [
     tag: 'Cultural Event',
     description: 'Hands-on origami folding, chopstick manners, and Japanese business card exchange drills.',
     imgUrl: 'https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=800&q=80',
-  },
-  {
-    id: 'g9',
-    title: 'Campus Life & Cherry Blossom Season in Tokyo',
-    category: 'japan',
-    tag: 'Japan Life',
-    description: 'Our alumni students enjoying spring season at their Japanese language school campus.',
-    imgUrl: 'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80',
   },
 ];
 
@@ -146,7 +130,6 @@ function GalleryPage() {
             <Tabs.Tab value="classroom">Classroom Learning</Tabs.Tab>
             <Tabs.Tab value="cultural">Japanese Cultural Workshops</Tabs.Tab>
             <Tabs.Tab value="placements">Placements & Careers</Tabs.Tab>
-            <Tabs.Tab value="japan">Study in Japan Life</Tabs.Tab>
           </Tabs.List>
         </Tabs>
 

@@ -146,10 +146,10 @@ function ServicesPage() {
               <IconPlaneDeparture size={28} />
             </ThemeIcon>
             <Title order={3} c="deepNavy.8" mb="xs">
-              Japan Career Mobility & Visa Support
+              Bilingual Job Preparation
             </Title>
             <Text size="sm" c="gray.7" mb="md">
-              Supporting Indian professionals securing direct employment in Japan with documentation and relocation advisory.
+              Prepare for bilingual roles with guidance on writing a resume in Japanese and interviewing with employers.
             </Text>
             <List
               spacing="xs"
@@ -161,9 +161,9 @@ function ServicesPage() {
               }
               mb="lg"
             >
-              <List.Item>Engineer / Specialist in Humanities / International Services visa guidance</List.Item>
+              <List.Item>Review job descriptions and identify the language skills employers request</List.Item>
               <List.Item>Rirekisho (履歴書) and Shokumu-keirekisho adaptation</List.Item>
-              <List.Item>Tokyo housing, insurance, and municipal registration advice</List.Item>
+              <List.Item>Practice answering interview questions about your work experience</List.Item>
             </List>
             <Link to="/career-support" style={{ textDecoration: 'none' }}>
               <Button variant="outline" color="deepNavy" size="sm">

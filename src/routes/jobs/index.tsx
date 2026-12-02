@@ -71,11 +71,11 @@ function JobsListPage() {
               CAREER DIRECTORY
             </Badge>
             <Text size="xs" c="dimmed">
-              Updated Daily with Verified Positions
+              Sample listings for career exploration
             </Text>
           </Group>
           <Title order={1} c="deepNavy.8">
-            Japanese Language Jobs & Opportunities
+            Japanese Language Job Examples
           </Title>
           <Text c="gray.7" size="md">
             Discover roles requiring Japanese language proficiency across technology, manufacturing, interpretation, and global operations.
@@ -97,7 +97,7 @@ function JobsListPage() {
             ) : (
               <>
                 Showing <strong style={{ color: '#202C38' }}>{data?.jobs.length || 0}</strong> of{' '}
-                <strong style={{ color: '#B74736' }}>{data?.total || 0}</strong> opportunities
+                <strong style={{ color: '#B74736' }}>{data?.total || 0}</strong> sample listings
               </>
             )}
           </Text>

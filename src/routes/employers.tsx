@@ -367,10 +367,10 @@ function EmployersPage() {
                     </ThemeIcon>
                     <Box style={{ flex: 1 }}>
                       <Text fw={600} size="sm" c="#FFF">
-                        Cross-Border Relocation & Visa Advisory
+                        Bilingual Candidate Matching
                       </Text>
                       <Text size="xs" c="gray.4">
-                        Guidance on Certificate of Eligibility (COE) and Japanese work visa processing for engineers.
+                        Find candidates whose Japanese language skills and technical experience match your role.
                       </Text>
                     </Box>
                   </Group>

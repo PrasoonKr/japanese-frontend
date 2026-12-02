@@ -28,7 +28,7 @@ export const Footer: React.FC = () => {
       <Container size="xl">
         <Grid gutter={40}>
           {/* Brand Info */}
-          <Grid.Col span={{ base: 12, md: 4 }}>
+          <Grid.Col span={{ base: 12, md: 5 }}>
             <Stack gap="sm">
               <Group gap="xs">
                 <Box
@@ -58,49 +58,24 @@ export const Footer: React.FC = () => {
                 </Box>
               </Group>
               <Text size="sm" c="gray.4" style={{ lineHeight: 1.6 }}>
-                Premier Japanese language institute offering certified JLPT training (N5–N1), study visa assistance, student accommodation, and bilingual recruitment connecting talent with Japanese multinational corporations.
+                {SITE_CONFIG.description}
               </Text>
             </Stack>
           </Grid.Col>
 
-          {/* Training & JLPT */}
-          <Grid.Col span={{ base: 6, sm: 4, md: 2 }}>
-            <Stack gap="xs">
+          <Grid.Col span={{ base: 12, sm: 4, md: 3 }}>
+            <Stack component="nav" aria-label="Footer navigation" gap="xs">
               <Text fw={700} size="sm" c="#FFF">
-                Language & JLPT
+                Quick Links
               </Text>
               <Link to="/courses" style={{ textDecoration: 'none', color: '#BAC8D4' }}>
-                <Text size="sm">All Courses</Text>
-              </Link>
-              <Link to="/courses" style={{ textDecoration: 'none', color: '#BAC8D4' }}>
-                <Text size="sm">N5 Beginner Course</Text>
-              </Link>
-              <Link to="/courses" style={{ textDecoration: 'none', color: '#BAC8D4' }}>
-                <Text size="sm">N4 & N3 Courses</Text>
-              </Link>
-              <Link to="/courses" style={{ textDecoration: 'none', color: '#BAC8D4' }}>
-                <Text size="sm">Business Kaiwa</Text>
+                <Text size="sm">Courses</Text>
               </Link>
               <Link to="/jlpt" style={{ textDecoration: 'none', color: '#BAC8D4' }}>
                 <Text size="sm">JLPT Exam Guide</Text>
               </Link>
-            </Stack>
-          </Grid.Col>
-
-          {/* Japan Pathways */}
-          <Grid.Col span={{ base: 6, sm: 4, md: 2 }}>
-            <Stack gap="xs">
-              <Text fw={700} size="sm" c="#FFF">
-                Japan Pathways
-              </Text>
               <Link to="/jobs" style={{ textDecoration: 'none', color: '#BAC8D4' }}>
                 <Text size="sm">Japanese Language Jobs</Text>
-              </Link>
-              <Link to="/study-in-japan" style={{ textDecoration: 'none', color: '#BAC8D4' }}>
-                <Text size="sm">Study in Japan</Text>
-              </Link>
-              <Link to="/accommodation" style={{ textDecoration: 'none', color: '#BAC8D4' }}>
-                <Text size="sm">Accommodation Support</Text>
               </Link>
               <Link to="/gallery" style={{ textDecoration: 'none', color: '#BAC8D4' }}>
                 <Text size="sm">Institute Gallery</Text>
@@ -112,15 +87,15 @@ export const Footer: React.FC = () => {
           </Grid.Col>
 
           {/* Contact Details */}
-          <Grid.Col span={{ base: 12, sm: 4, md: 4 }}>
+          <Grid.Col span={{ base: 12, sm: 8, md: 4 }}>
             <Stack gap="xs">
               <Text fw={700} size="sm" c="#FFF">
-                Centres & Contact
+                Location & Contact
               </Text>
-              <Group gap="xs" align="flex-start">
+              <Group gap="xs" align="flex-start" wrap="nowrap">
                 <IconMapPin size={16} color="#B74736" style={{ marginTop: 3, flexShrink: 0 }} />
                 <Text size="sm" c="gray.4">
-                  {SITE_CONFIG.locations[0].city}: {SITE_CONFIG.locations[0].address}
+                  {SITE_CONFIG.locations[0].address}
                 </Text>
               </Group>
               <Group gap="xs">
@@ -141,26 +116,9 @@ export const Footer: React.FC = () => {
 
         <Divider my={30} color="#35526C" />
 
-        {/* Bottom Bar */}
-        <Group justify="space-between" align="center" wrap="wrap">
-          <Text size="xs" c="gray.5">
-            © {new Date().getFullYear()} {SITE_CONFIG.name} ({SITE_CONFIG.badgeSubtitle}). All rights reserved.
-          </Text>
-          <Group gap="lg">
-            <Link to="/courses" style={{ textDecoration: 'none', color: '#BAC8D4', fontSize: '12px' }}>
-              Courses
-            </Link>
-            <Link to="/jlpt" style={{ textDecoration: 'none', color: '#BAC8D4', fontSize: '12px' }}>
-              JLPT
-            </Link>
-            <Link to="/jobs" style={{ textDecoration: 'none', color: '#BAC8D4', fontSize: '12px' }}>
-              Jobs
-            </Link>
-            <Link to="/contact" style={{ textDecoration: 'none', color: '#BAC8D4', fontSize: '12px' }}>
-              Contact Us
-            </Link>
-          </Group>
-        </Group>
+        <Text size="xs" c="gray.5">
+          ? {new Date().getFullYear()} {SITE_CONFIG.name} ({SITE_CONFIG.badgeSubtitle}). All rights reserved.
+        </Text>
       </Container>
     </Box>
   );

@@ -1,0 +1,55 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding-block: 12px;
+}
+
+.brand {
+  flex-shrink: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.navigation {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  width: min(100%, 28rem);
+}
+
+.navigation .navLink {
+  padding-inline: 4px;
+  font-size: 1rem;
+  height: 36px;
+}
+
+.navigation .enquire {
+  padding-inline: 4px;
+  height: 36px;
+}
+
+@media (min-width: $mantine-breakpoint-md) {
+  .layout {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 24px;
+    min-height: 74px;
+  }
+
+  .navigation {
+    display: flex;
+    align-items: center;
+    width: auto;
+    gap: 8px;
+  }
+
+  .navigation .navLink {
+    padding-inline: 10px;
+  }
+
+  .navigation .enquire {
+    padding-inline: 14px;
+  }
+}

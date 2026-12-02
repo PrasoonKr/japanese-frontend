@@ -114,6 +114,7 @@ function JobDetailPage() {
           <Group justify="space-between" align="flex-start" wrap="wrap">
             <Stack gap="xs" style={{ flex: 1, minWidth: 280 }}>
               <Group gap="xs">
+                <Badge color="gray">Sample listing</Badge>
                 <BadgeJlpt level={job.jlptRequired} size="md" />
                 <Badge variant="subtle" color="gray" size="sm">
                   {job.workMode}
@@ -162,7 +163,7 @@ function JobDetailPage() {
               </Button>
               <Link to="/apply/$jobId" params={{ jobId: job.id }} style={{ textDecoration: 'none' }}>
                 <Button size="md" color="japaneseRed">
-                  Apply for this Role
+                  View Sample Application
                 </Button>
               </Link>
             </Group>
@@ -357,14 +358,14 @@ function JobDetailPage() {
                   style={{ textDecoration: 'none', marginTop: 24, display: 'block' }}
                 >
                   <Button fullWidth size="md" color="japaneseRed">
-                    Apply Now
+                    View Sample Application
                   </Button>
                 </Link>
 
                 <Group gap="xs" mt="md" justify="center">
                   <IconShieldCheck size={16} color="#2B8A3E" />
                   <Text size="11px" c="dimmed">
-                    Verified position with direct corporate payroll
+                    Example role for career exploration
                   </Text>
                 </Group>
               </Card>
