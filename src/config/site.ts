@@ -6,8 +6,8 @@ export const SITE_CONFIG = {
   badgeSubtitle: "Japanese Language Jobs Services",
   logoKanji: "日", // Japanese character for Nihon / Sun
   description: "JLJ Institute offers Japanese language courses and JLPT preparation from N5 to N1. We help Japanese speakers find bilingual job opportunities and provide placement support.",
-  contactEmail: "Info@japanestlanguagejobsservices.com",
-  contactPhone: "+91 98114 92323",
+  contactEmail: "Info@japaneselanguagejobsservices.com",
+  contactPhone: "+91 95999 76171",
   alternatePhone: "+91 74108 02680",
   locations: [
     { city: "Gurugram", country: "India", address: "Plot no.618, Sector 40, Gurugram, Haryana 122003" },

@@ -32,6 +32,19 @@ export const Route = createFileRoute('/')({
   component: HomePage,
 });
 
+const placementClients = [
+  { name: 'Maruti Suzuki' },
+  { name: 'Honda' },
+  { name: 'Yamaha' },
+  { name: 'Daiwa Kasei Pvt Ltd.', location: 'Greater Noida' },
+  { name: 'IHG InterContinental Hotel Group', location: 'Gurgaon' },
+  { name: 'SoftDel Pvt Ltd', location: 'Pune' },
+  { name: 'HCL TECHNOLOGY PVT LTD', location: 'Bangalore, Chennai and Noida' },
+  { name: 'Amazon Pvt Ltd.', location: 'Bangalore' },
+  { name: 'Stellarix Consultancy Services Pvt. Ltd', location: 'Jaipur' },
+  { name: 'Allianz Global Assistance', location: 'Noida' },
+];
+
 function HomePage() {
   return (
     <Box>
@@ -192,7 +205,25 @@ function HomePage() {
         </Container>
       </Box>
 
-      {/* 3. CALL TO ACTION BANNER */}
+      <Box component="section" aria-labelledby="placement-clients" py={60}>
+        <Container size="xl">
+          <Stack gap="xs" align="center" ta="center" mb="xl">
+            <Title id="placement-clients" order={2} c="deepNavy.8">Our Valuable Clients</Title>
+            <Text fs="italic" c="japaneseRed.7">One Step One Goal - Japan (日本)</Text>
+            <Text c="gray.7">We offer placement support to candidates seeking Japanese language roles at these companies.</Text>
+          </Stack>
+          <SimpleGrid component="ul" cols={{ base: 1, xs: 2, lg: 5 }} spacing="md" m={0} p={0} style={{ listStyle: 'none' }}>
+            {placementClients.map(({ name, location }) => (
+              <Card component="li" key={name} withBorder radius="md" padding="md">
+                <Text fw={700} c="deepNavy.8">{name}</Text>
+                {location && <Text size="sm" c="gray.7" mt={4}>{location}</Text>}
+              </Card>
+            ))}
+          </SimpleGrid>
+        </Container>
+      </Box>
+
+      {/* Call to action */}
       <Box
         py={65}
         style={{
