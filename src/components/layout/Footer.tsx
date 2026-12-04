@@ -107,7 +107,7 @@ export const Footer: React.FC = () => {
               <Group gap="xs">
                 <IconPhone size={16} color="#B74736" style={{ flexShrink: 0 }} />
                 <Text size="sm" c="gray.4">
-                  {SITE_CONFIG.contactPhone} / {SITE_CONFIG.alternatePhone}
+                  {SITE_CONFIG.contactPhone}
                 </Text>
               </Group>
             </Stack>

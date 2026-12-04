@@ -33,9 +33,9 @@ export const Route = createFileRoute('/')({
 });
 
 const placementClients = [
-  { name: 'Maruti Suzuki' },
-  { name: 'Honda' },
-  { name: 'Yamaha' },
+  { name: 'Maruti Suzuki', location: 'Gurgaon' },
+  { name: 'Honda', location: 'Noida' },
+  { name: 'Yamaha', location: 'Delhi' },
   { name: 'Daiwa Kasei Pvt Ltd.', location: 'Greater Noida' },
   { name: 'IHG InterContinental Hotel Group', location: 'Gurgaon' },
   { name: 'SoftDel Pvt Ltd', location: 'Pune' },
