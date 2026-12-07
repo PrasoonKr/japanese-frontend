@@ -13,17 +13,9 @@ import {
   Tabs,
   ThemeIcon,
   List,
-  Modal,
-  TextInput,
-  Select,
-  Textarea,
   Box,
   Divider,
 } from '@mantine/core';
-import { useDisclosure } from '@mantine/hooks';
-import { useForm } from 'react-hook-form';
-import { zodResolver } from '@hookform/resolvers/zod';
-import { z } from 'zod';
 import {
   IconBook,
   IconClock,
@@ -181,45 +173,8 @@ const COURSES_DATA: CourseItem[] = [
   }
 ];
 
-const EnquirySchema = z.object({
-  fullName: z.string().min(2, 'Name is required'),
-  email: z.string().email('Valid email required'),
-  phone: z.string().min(8, 'Phone number required'),
-  courseLevel: z.string().min(1, 'Select a course'),
-  preferredMode: z.string().min(1, 'Select class mode'),
-  message: z.string().optional(),
-});
-
-type EnquiryValues = z.infer<typeof EnquirySchema>;
-
 function CoursesPage() {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
-  const [openedModal, { open: openModal, close: closeModal }] = useDisclosure(false);
-  const [selectedCourseForEnquiry, setSelectedCourseForEnquiry] = useState<CourseItem | null>(null);
-  const [isSubmitted, setIsSubmitted] = useState(false);
-
-  const { register, handleSubmit, setValue, reset, formState: { errors } } = useForm<EnquiryValues>({
-    resolver: zodResolver(EnquirySchema),
-    defaultValues: {
-      courseLevel: 'JLPT N5',
-      preferredMode: 'Classroom (Delhi NCR)',
-    }
-  });
-
-  const handleEnquireClick = (course: CourseItem) => {
-    setSelectedCourseForEnquiry(course);
-    setValue('courseLevel', course.level);
-    setIsSubmitted(false);
-    openModal();
-  };
-
-  const onEnquirySubmit = (values: EnquiryValues) => {
-    setIsSubmitted(true);
-    setTimeout(() => {
-      reset();
-    }, 2000);
-  };
-
   const filteredCourses = selectedCategory === 'all'
     ? COURSES_DATA
     : COURSES_DATA.filter((c) => c.category === selectedCategory);
@@ -336,7 +291,8 @@ function CoursesPage() {
                 <Button
                   color="japaneseRed"
                   size="sm"
-                  onClick={() => handleEnquireClick(course)}
+                  component={Link}
+                  to="/contact"
                 >
                   Enquire for Next Batch
                 </Button>
@@ -402,81 +358,6 @@ function CoursesPage() {
         </Card>
       </Container>
 
-      {/* Enquiry Modal */}
-      <Modal
-        opened={openedModal}
-        onClose={closeModal}
-        title={<Text fw={700} size="md" c="deepNavy.8">Course Admission Enquiry</Text>}
-        centered
-        radius="md"
-      >
-        {isSubmitted ? (
-          <Stack align="center" ta="center" py="xl">
-            <ThemeIcon color="teal" size={54} radius="xl">
-              <IconCheck size={32} />
-            </ThemeIcon>
-            <Title order={3} c="deepNavy.8">
-              Enquiry Received!
-            </Title>
-            <Text size="sm" c="gray.7">
-              Our course counselor will contact you within 24 hours with syllabus details and batch timings for <strong>{selectedCourseForEnquiry?.level}</strong>.
-            </Text>
-            <Button color="japaneseRed" onClick={closeModal} mt="sm">
-              Close
-            </Button>
-          </Stack>
-        ) : (
-          <form onSubmit={handleSubmit(onEnquirySubmit)}>
-            <Stack gap="sm">
-              <TextInput
-                label="Full Name"
-                placeholder="Your Name"
-                withAsterisk
-                {...register('fullName')}
-                error={errors.fullName?.message}
-              />
-              <TextInput
-                label="Email Address"
-                placeholder="name@example.com"
-                withAsterisk
-                {...register('email')}
-                error={errors.email?.message}
-              />
-              <TextInput
-                label="Phone / WhatsApp Number"
-                placeholder="+91 98765 43210"
-                withAsterisk
-                {...register('phone')}
-                error={errors.phone?.message}
-              />
-              <TextInput
-                label="Selected Course"
-                value={selectedCourseForEnquiry?.title || 'Japanese Language Course'}
-                readOnly
-              />
-              <Select
-                label="Preferred Learning Mode"
-                data={[
-                  { value: 'Classroom (Delhi NCR)', label: 'Classroom Batches (Delhi NCR)' },
-                  { value: 'Online Live Classes', label: 'Online Live Interactive Classes' },
-                  { value: 'Weekend Batch Only', label: 'Weekend Batch (Working Professionals)' },
-                ]}
-                defaultValue="Classroom (Delhi NCR)"
-                onChange={(val) => setValue('preferredMode', val || 'Classroom (Delhi NCR)')}
-              />
-              <Textarea
-                label="Any Questions or Prior Japanese Experience?"
-                placeholder="Tell us if you have studied Hiragana or have any target JLPT date..."
-                rows={3}
-                {...register('message')}
-              />
-              <Button type="submit" color="japaneseRed" fullWidth mt="md">
-                Submit Course Enquiry
-              </Button>
-            </Stack>
-          </form>
-        )}
-      </Modal>
     </Box>
   );
 }
